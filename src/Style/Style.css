@@ -1,0 +1,189 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.header,
+.footer {
+  width: 98%;
+  /* background-color: rgb(250, 246, 246); */
+  height: 70px;
+  border-radius: 10px;
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  margin-left: 1%;
+  display: flex;
+}
+body
+{
+  background-image: url(../images/film2.jpg );
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.container-right-side {
+  border: 2px white solid;
+  width: 700px;
+  padding: 20px;
+  margin: auto;
+  justify-content: center;
+  align-items: center;
+  height: 570px;
+  border-radius: 6px;
+  box-shadow: 0 0 4px white;
+  animation-name: newanime;
+  animation-duration: 2s;
+  animation-iteration-count: 2s;
+  animation-delay: 0s;
+}
+@keyframes newanime {
+  
+   from
+   {
+    transform: translateX(200px);
+    transition: 2s;
+   }
+  
+}
+.container {
+  display: flex;
+  gap: 60px;
+}
+.form-container input{
+  width: 500px;
+  height: 60px;
+  padding-left: 20px;
+  border-radius: 7px;
+}
+.form-container button
+{
+  width: 500px;
+  height: 70px;
+  padding-left: 20px;
+  border-radius: 7px;
+  font-size: 30px;
+  font-family: 'Poppins ';
+  font-weight: bold;
+  margin-top: -2%;
+}
+.forgot p a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.forgot {
+  margin-top: 3%;
+}
+.no-account {
+  color: gray;
+}
+span {
+  margin-left: 7%;
+}
+span a {
+  text-decoration: none;
+  color: red;
+  /* color: rgb(23, 202, 23); */
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#sms-green,#sms-white {
+    color: white;
+    font-size:48px;
+  font-family: 'Poppins';
+  font-weight: bold;
+}
+.sms-home {
+  position: absolute;
+  margin-top: -25%;
+  margin-left: 4%;
+}
+.disconnect {
+  display: flex;
+  margin-left: 83%;
+  background-color:black;
+  /* background-color: rgb(23, 202, 23); */
+  border-radius: 6px;
+  color: white;
+  padding: 8px;
+  height: 50px;
+  cursor: pointer;
+}
+
+.title-book p {
+  color:black;
+  font-weight: bold;
+  /* color: rgb(23, 202, 23); */
+  font-size: 18px;
+}
+.name-disconnect p {
+  color: white;
+  font-family: 'Poppins';
+}
+.deconnexion {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.icon-book i {
+  color:white;
+  /* color: rgb(23, 202, 23); */
+  font-size: 35px;
+}
+.disconnect i
+{
+  color:white;
+  font-size: 35px;
+}
+.container-left-side img {
+  background-color: transparent;
+  opacity: 0;
+}
+.name-disconnect {
+  padding-top: 9px;
+}
+.title-book {
+  padding-top: 10px;
+}
+.footer-icon i {
+  color:white;
+  /* color: rgb(23, 202, 23); */
+  margin-left: 7%;
+  font-size: 40px;
+  cursor: pointer;
+}
+.footer-icon {
+  margin-left: 20%;
+}
+.footer-icon .icon {
+  transition: filter 0.3s;
+}
+
+.footer-icon:hover .icon {
+  filter: blur(4px);
+}
+
+.footer-icon .icon:hover {
+  filter: none;
+}
+button:hover
+{
+  background-color: green;
+  color: white;
+  transition: 0.7s ease-in;
+  transform: scale(1);
+}
+#Right-side
+{
+  height: 600px;
+}
+#error
+{
+  color: red;
+}

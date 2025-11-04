@@ -1,0 +1,41 @@
+body
+{
+    background-color: white;
+}
+.cold
+{
+    width: 5px;
+}
+#Card-book
+{
+    border: 2px red solid;
+}
+#bookContainer
+{
+    display: flex;
+    gap: 50px;
+}
+h5
+{
+    font-size: 40px;
+    font-family: "Poppins";
+}
+.first p 
+{
+    font-size: 28px;
+    color: black;
+    font-weight: bold;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.card-book-left img 
+{
+    height: 430px;
+    width: 400px;
+    cursor: pointer;
+    border-radius: 7px;
+}
+.card-book-left
+{
+    box-shadow: 0 0 10px black solid;
+
+}
